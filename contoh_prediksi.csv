@@ -1,0 +1,4 @@
+Index,Pregnancies,Glucose,BloodPressure,Skinthickness,Insulin,BMI,DiabetesPedigreeFunction,Age,Aktual,Prob,Prediksi,Jenis
+387,8,105,100,36,0,43.3,0.239,45,1,0.6530344858930432,1,TP
+630,7,114,64,0,0,27.4,0.732,34,1,0.39059844960870893,0,FN
+44,7,159,64,0,0,27.4,0.294,40,0,0.7002616725985898,1,FP
